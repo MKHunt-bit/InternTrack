@@ -1,7 +1,10 @@
 import sqlite3
 from flask import Flask, render_template, request, redirect, url_for
+from database import initialize_database
 
 app = Flask(__name__)
+
+initialize_database()
 
 @app.route("/", methods=["GET", "POST"])
 def home():
