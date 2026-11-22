@@ -1,0 +1,176 @@
+body {
+    background-color: #151122;
+    color: white;
+}
+
+h1 {
+    color: #c084fc;
+    font-size: 48px;
+    text-align: center;
+}
+
+.application {
+    background-color: #241b36;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #624580;
+}
+
+.application h3 {
+    color: #e9d5ff;
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.application-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;    
+}
+
+.position {
+    color: #c4b5d6;
+    font-size: 16px;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+form {
+    background-color: #241b36;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+form input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #624580;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+form input::placeholder{
+    color: #8856a8;
+    font-size: 16px;
+    opacity: 1;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #e9d5ff;
+}
+
+form button {
+    background-color: #9333ea;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+}
+
+form button:hover {
+    background-color: #7e22ce;
+}
+
+form select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: white;
+    color: #8856a8;
+    border: 1px solid #624580;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    cursor: pointer;
+    opacity: 1;
+}
+
+.applied {
+    background-color: #164e3d;
+    color: #a7f3d0;
+}
+
+.interviewing {
+    background-color: #4c1d95;
+    color: #e9d5ff;
+}
+
+.rejected {
+    background-color: #7f1d1d;
+    color: #fecaca;
+}
+
+.offer {
+    background-color: #854d0e;
+    color: #fef08a;
+}
+
+.pending {
+    background-color: #374151;
+    color: #e5e7eb;    
+}
+
+.update-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    margin-top: 15px;
+    margin-bottom: 0;
+    background: transparent;
+}
+
+.update-status select {
+    width: 160px;
+    margin-bottom: 0;
+    padding: 8px;
+}
+
+.update-status button {
+    width: auto;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+.delete-form {
+    background: transparent;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.delete-form button {
+    background-color: #991b1b;
+    color: white;
+    width: auto;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.delete-form button:hover {
+    background-color: #7f1d1d;
+}
