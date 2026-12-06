@@ -9,6 +9,13 @@ InternTrack was developed as an independent software engineering
 project to gain hands-on experience in full-stack development,
 relational databases, cloud infrastructure, and version control.
 
+
+## Application Preview
+
+![InternTrack Dashboard](dashboard.png)
+
+*InternTrack dashboard displaying sample internship applications.*
+
 ## Features
 
 - Add, view, update, and delete internship applications.
