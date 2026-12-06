@@ -131,8 +131,6 @@ InternTrack/
 |-- README.md
 ```
 
-## Getting Started
-
 ### Prerequisites
 
 - Python 3
